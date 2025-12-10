@@ -1,0 +1,15 @@
+# 04:14 - Sobrescrevendo variáveis
+# Demonstra como sobrescrever variáveis definidas globalmente em jobs específicos
+
+variables:
+  NOME: "Danilo Dorgam"
+
+apresenta_nome:
+  script:
+    - echo "Meu nome é ${NOME}"
+
+apresenta_outro_nome:
+  variables:
+    NOME: "Codeinloop"
+  script:
+    - echo "Meu nome é ${NOME}"

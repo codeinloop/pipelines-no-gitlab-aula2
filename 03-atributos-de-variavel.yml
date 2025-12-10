@@ -1,0 +1,18 @@
+# 05:07 - Explicando atributos de uma variável
+# Demonstra o uso de description e value em variáveis
+
+variables:
+  NOME:
+    description: "Nome da Pessoa"
+    value: "Danilo"
+  OUTRONOME:
+    description: "Sobrenome da Pessoa"
+
+apresenta_nome:
+  script:
+    - echo "Meu nome é ${NOME} ${OUTRONOME}"
+
+apresenta_outro_nome:
+  variables: {}
+  script:
+    - echo "Meu nome é ${NOME} ${OUTRONOME}"

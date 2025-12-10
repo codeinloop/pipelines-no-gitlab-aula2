@@ -1,0 +1,9 @@
+# 09:40 - Sobrescrevendo variáveis em runtime
+# Demonstra como variáveis podem ser sobrescritas em runtime via interface do GitLab
+
+variables:
+  NOME: "Danilo Dorgam"
+
+apresenta_nome:
+  script:
+    - echo "Meu nome é ${NOME} ${OUTRONOME}"

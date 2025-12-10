@@ -1,0 +1,15 @@
+# 01:07 - Explicando variáveis e escopos
+# Demonstra como variáveis funcionam em diferentes escopos no GitLab CI
+
+variables:
+  NOME: "Danilo Dorgam"
+
+apresenta_nome:
+  script:
+    - echo "Meu nome é ${NOME}"
+
+apresenta_outro_nome:
+  variables:
+    NOME: "Codeinloop"
+  script:
+    - echo "Meu nome é ${NOME}"

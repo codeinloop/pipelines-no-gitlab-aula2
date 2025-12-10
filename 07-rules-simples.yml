@@ -1,0 +1,15 @@
+# 15:37 - Definindo rules simples em um job
+# Demonstra como usar rules para controlar quando um job deve ser executado
+
+stages:
+  - build
+  - test
+
+BUILD_PRD:
+  stage: build
+  script:
+    - echo "CONSTRUINDO PRD"
+  rules:
+    - if: "$BUILD_PRD == 'true'"
+      when: on_success
+    - when: never

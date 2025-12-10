@@ -1,0 +1,37 @@
+# ============================================
+# GitLab CI/CD - Aula 2: Variáveis na Prática
+# ============================================
+#
+# Para testar cada tópico da aula, descomente o import correspondente abaixo.
+# IMPORTANTE: Teste um arquivo por vez para evitar conflitos!
+#
+# 📺 Vídeo completo: https://www.youtube.com/watch?v=T90kV3Pyfh4
+#
+
+include:
+  # 01:07 - Explicando variáveis e escopos
+  # - local: '01-variaveis-e-escopos.yml'
+
+  # 04:14 - Sobrescrevendo variáveis
+  # - local: '02-sobrescrevendo-variaveis.yml'
+
+  # 05:07 - Explicando atributos de uma variável
+  # - local: '03-atributos-de-variavel.yml'
+
+  # 09:40 - Sobrescrevendo variáveis em runtime
+  # - local: '04-sobrescrevendo-runtime.yml'
+
+  # 05:13 - Definindo descrição e valores de variáveis globais
+  # - local: '05-descricao-valores-globais.yml'
+
+  # 12:33 - Passando variáveis entre jobs
+  # - local: '06-passando-variaveis-entre-jobs.yml'
+
+  # 15:37 - Definindo rules simples em um job
+  # - local: '07-rules-simples.yml'
+
+  # 17:21 - Mostrando valores mascarados na CI
+  # - local: '08-valores-mascarados.yml'
+
+  # 18:16 - Inputs: variáveis e tipos
+  - local: '09-inputs-variaveis-tipos.yml'

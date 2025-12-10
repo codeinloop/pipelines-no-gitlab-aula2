@@ -1,0 +1,18 @@
+# 05:13 - Definindo descrição e valores de variáveis globais
+# Demonstra como usar description e value para documentar variáveis globais
+
+variables:
+  NOME:
+    description: "Nome da Pessoa"
+    value: "Danilo"
+  OUTRONOME:
+    description: "Sobrenome da Pessoa"
+
+apresenta_nome:
+  script:
+    - echo "Meu nome é ${NOME} ${OUTRONOME}"
+
+apresenta_outro_nome:
+  variables: {}
+  script:
+    - echo "Meu nome é ${NOME} ${OUTRONOME}"

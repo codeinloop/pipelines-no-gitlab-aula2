@@ -1,0 +1,21 @@
+# 12:33 - Passando variáveis entre jobs
+# Demonstra como passar variáveis entre jobs usando dotenv artifacts e dependencies
+
+stages:
+  - build
+  - test
+
+CRIAR_VARIAVEL:
+  stage: build
+  script:
+    - echo "VARIAVEL_EXEMPLO=codeinloop" > build.env
+  artifacts:
+    reports:
+      dotenv: build.env
+
+USAR_VARIAVEL:
+  stage: test
+  dependencies:
+    - CRIAR_VARIAVEL
+  script:
+    - echo "O valor da VARIAVEL_EXEMPLO é $VARIAVEL_EXEMPLO"

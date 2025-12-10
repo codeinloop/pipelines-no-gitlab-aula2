@@ -1,0 +1,11 @@
+# 17:21 - Mostrando valores mascarados na CI
+# Demonstra como variáveis mascaradas são exibidas nos logs da CI
+
+stages:
+  - build
+  - test
+
+BUILD_PRD:
+  stage: build
+  script:
+    - echo "envs mascaradas $SENHA $SENHA_DOIS"

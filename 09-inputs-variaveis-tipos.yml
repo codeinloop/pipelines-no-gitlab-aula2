@@ -1,0 +1,27 @@
+# 18:16 - Inputs: variáveis e tipos
+# Demonstra como usar inputs com diferentes tipos (boolean, string, number) e opções
+
+spec:
+  inputs:
+    executa_job:
+      type: boolean
+      description: "Define se o job deve ser executado"
+    nome_job:
+      description: "nome do JOB"
+    numero_porta:
+      type: number
+      description: "Número da porta para o serviço"
+      default: 443
+      options:
+        - 8080
+        - 443
+        - 80
+---
+
+$[[ inputs.nome_job ]]:
+  script:
+    - echo "Executando porta $[[ inputs.numero_porta ]]"
+  rules:
+    - if: '"$[[ inputs.executa_job ]]" == "true"'
+      when: always
+    - when: never
